@@ -1,10 +1,15 @@
-# YOLO Tennis Analysis
+# YOLO Tennis Detection
 
 A computer vision project for tennis video analysis using YOLO, OpenCV, and custom court mapping logic.
 
 The project detects tennis players, tracks the tennis ball, detects court keypoints, and visualizes player/ball movement both on the original video and on a mini-court overlay.
 
-![Demo](output_video.gif)
+[//]: # (![Demo]&#40;output_video.gif&#41;)
+<p align="center">
+
+  <img src="output_video.gif" width="900">
+
+</p>
 
 ## Features
 
@@ -17,42 +22,6 @@ The project detects tennis players, tracks the tennis ball, detects court keypoi
 - Player and ball positions projected onto the mini-court
 - Ball hit/frame change detection
 - Annotated video export
-
-## Project Structure
-
-```text
-Yolo_tennis_detection/
-├── config/
-│   ├── __init__.py
-│   └── config.py
-├── court_line_detector/
-│   ├── __init__.py
-│   └── court_line_detector.py
-├── input_video/
-│   └── .gitkeep
-├── mini_court/
-│   ├── __init__.py
-│   └── mini_court.py
-├── models/
-│   └── .gitkeep
-├── output_video/
-│   └── .gitkeep
-├── tracker_stubs/
-│   └── .gitkeep
-├── trackers/
-│   ├── __init__.py
-│   ├── ball_tracker.py
-│   └── player_tracker.py
-├── utils/
-│   ├── __init__.py
-│   ├── bbox_utils.py
-│   ├── convert.py
-│   └── video_utils.py
-├── main.py
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
 
 ## Installation
 
